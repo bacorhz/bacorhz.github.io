@@ -1,0 +1,1120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51短剧吃瓜_短剧圈最新动态_短剧热播榜单与追剧攻略</title>
+<meta name="description" content="51短剧吃瓜聚焦短剧圈最新动态，整理热播短剧榜单、新剧上线时间、演员幕后花絮与追剧攻略，适合短剧爱好者快速掌握每日吃瓜要点。">
+<meta name="keywords" content="短剧热播榜,短剧新剧上线,短剧演员花絮,短剧追剧攻略,短剧圈动态">
+<style>
+:root{
+  --bg:#0e0b14;
+  --bg-soft:#16111f;
+  --panel:#1c1526;
+  --panel-2:#241a31;
+  --line:#33263f;
+  --txt:#f2ecfa;
+  --txt-2:#bcadcd;
+  --txt-3:#8d7c9f;
+  --main:#ff4d7d;
+  --main-2:#ff8a3d;
+  --accent:#7c5cff;
+  --accent-2:#26d0a8;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.38);
+  --header-h:64px;
+  --notice-h:40px;
+  --max:1320px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(900px 500px at 12% -8%, rgba(255,77,125,.16), transparent 60%),
+    radial-gradient(800px 480px at 92% 2%, rgba(124,92,255,.16), transparent 62%),
+    var(--bg);
+  color:var(--txt);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:15px;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 吸顶公告 ---------- */
+.notice{
+  background:linear-gradient(90deg,#ff4d7d,#ff8a3d 55%,#7c5cff);
+  color:#170d1c;
+  font-size:13px;
+  font-weight:700;
+  height:var(--notice-h);
+  display:flex;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:60;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;overflow:hidden}
+.notice-tag{
+  background:#170d1c;color:#ffd9e4;font-size:11px;letter-spacing:.08em;
+  padding:2px 8px;border-radius:999px;flex:none;
+}
+.notice p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice a{flex:none;border-bottom:1px solid rgba(23,13,28,.5)}
+
+/* ---------- 页头 ---------- */
+.header{
+  position:sticky;
+  top:var(--notice-h);
+  z-index:55;
+  background:rgba(14,11,20,.9);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+  height:var(--header-h);
+}
+.header .wrap{display:flex;align-items:center;gap:18px;height:100%}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-text{font-size:18px;font-weight:900;letter-spacing:.02em;white-space:nowrap}
+.brand-text em{font-style:normal;color:var(--main)}
+.nav{display:flex;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  padding:7px 11px;border-radius:999px;font-size:13.5px;color:var(--txt-2);
+  white-space:nowrap;transition:.18s;
+}
+.nav a:hover{background:var(--panel-2);color:var(--txt)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:168px;background:var(--panel);border:1px solid var(--line);color:var(--txt);
+  border-radius:999px;padding:7px 12px;font-size:13px;transition:.2s;
+}
+.search-box input::placeholder{color:var(--txt-3)}
+.search-box input:focus{width:210px;border-color:var(--main);outline:none}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;border-radius:999px;
+  padding:8px 16px;font-size:13.5px;font-weight:700;border:1px solid transparent;
+  transition:.18s;
+}
+.btn-main{background:linear-gradient(135deg,var(--main),var(--main-2));color:#1a0d18}
+.btn-main:hover{filter:brightness(1.08)}
+.btn-ghost{border-color:var(--line);color:var(--txt-2)}
+.btn-ghost:hover{border-color:var(--main);color:var(--txt)}
+
+/* ---------- 首屏 ---------- */
+.hero{position:relative;padding:44px 0 30px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:38px;align-items:center}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;
+  color:var(--accent-2);background:rgba(38,208,168,.1);border:1px solid rgba(38,208,168,.32);
+  padding:4px 12px;border-radius:999px;margin-bottom:16px;letter-spacing:.04em;
+}
+.hero-kicker i{width:6px;height:6px;border-radius:50%;background:var(--accent-2);display:block}
+.hero h1{
+  font-size:clamp(34px,4.6vw,54px);
+  letter-spacing:-.01em;
+  background:linear-gradient(100deg,#fff 12%,#ffb4c8 48%,#ff9a5c 74%,#a894ff 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:14px;
+}
+.hero-lead{color:var(--txt-2);font-size:15.5px;max-width:540px;margin-bottom:22px}
+.hero-lead strong{color:var(--txt);font-weight:700}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:21px;font-weight:900;color:var(--txt);letter-spacing:.01em}
+.hero-stats span{font-size:12.5px;color:var(--txt-3)}
+
+/* 首屏视觉：剧场屏幕拼贴 */
+.hero-visual{position:relative;height:390px}
+.screen{
+  position:absolute;border-radius:var(--radius);overflow:hidden;
+  border:1px solid rgba(255,255,255,.1);box-shadow:var(--shadow);
+  background:var(--panel);
+}
+.screen img{width:100%;height:100%;object-fit:cover}
+.screen::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 42%,rgba(12,8,18,.88));
+}
+.screen-cap{
+  position:absolute;left:10px;right:10px;bottom:9px;z-index:2;
+  font-size:12px;font-weight:700;line-height:1.4;
+}
+.screen-cap span{display:block;font-size:10.5px;color:var(--main);font-weight:800;letter-spacing:.06em}
+.s1{width:56%;height:64%;left:0;top:0;z-index:2}
+.s2{width:40%;height:44%;right:0;top:8%;z-index:3}
+.s3{width:44%;height:38%;right:4%;bottom:0;z-index:4}
+.s4{width:34%;height:30%;left:8%;bottom:2%;z-index:5}
+.hero-badge{
+  position:absolute;left:56%;top:4%;z-index:6;
+  background:var(--main);color:#1a0d18;font-size:11.5px;font-weight:900;
+  padding:4px 10px;border-radius:999px;transform:rotate(3deg);
+  box-shadow:0 8px 18px rgba(255,77,125,.4);
+}
+
+/* ---------- 主布局：左侧单栏 ---------- */
+.layout{
+  display:grid;
+  grid-template-columns:222px minmax(0,1fr);
+  gap:32px;
+  align-items:start;
+  padding-bottom:56px;
+}
+.side{position:sticky;top:calc(var(--notice-h) + var(--header-h) + 18px)}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 14px;margin-bottom:16px;
+}
+.side-card h2{
+  font-size:12px;letter-spacing:.14em;color:var(--txt-3);text-transform:uppercase;
+  margin-bottom:12px;font-weight:800;
+}
+.channel-list{display:flex;flex-direction:column;gap:2px}
+.channel-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 10px;border-radius:var(--radius-sm);font-size:13.5px;color:var(--txt-2);
+  transition:.16s;
+}
+.channel-list a:hover{background:var(--panel-2);color:var(--txt)}
+.channel-list a i{
+  font-style:normal;font-size:11px;color:var(--txt-3);
+  background:var(--panel-2);padding:1px 7px;border-radius:999px;
+}
+.side-note{font-size:12.5px;color:var(--txt-3);line-height:1.65}
+.side-note b{color:var(--main);font-weight:800}
+
+/* ---------- 板块通用 ---------- */
+.section{margin-bottom:44px;scroll-margin-top:calc(var(--notice-h) + var(--header-h) + 16px)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head h2{font-size:22px;letter-spacing:-.005em}
+.sec-head h2 span{
+  display:inline-block;font-size:11px;font-weight:800;letter-spacing:.12em;
+  color:var(--main);vertical-align:middle;margin-left:9px;
+  border:1px solid rgba(255,77,125,.4);border-radius:999px;padding:2px 8px;
+  transform:translateY(-2px);
+}
+.sec-head p{font-size:13px;color:var(--txt-3);max-width:560px}
+.sec-link{font-size:13px;font-weight:700;color:var(--main);white-space:nowrap}
+.sec-link:hover{color:var(--main-2)}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(160deg,var(--panel),var(--bg-soft));
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;
+}
+.overview p{color:var(--txt-2);font-size:14.5px;margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--txt);font-weight:700}
+.overview em{font-style:normal;color:var(--accent-2);font-weight:700}
+
+/* 精选卡片 */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,77,125,.45);box-shadow:0 14px 28px rgba(0,0,0,.34)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-cover img{width:100%;height:100%;object-fit:cover}
+.card-rank{
+  position:absolute;left:9px;top:9px;background:rgba(14,11,20,.82);
+  color:var(--main-2);font-size:11px;font-weight:900;padding:2px 8px;border-radius:999px;
+  border:1px solid rgba(255,138,61,.46);
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px;line-height:1.42}
+.card-type{
+  display:inline-block;font-size:11px;font-weight:800;color:var(--accent-2);
+  background:rgba(38,208,168,.12);border:1px solid rgba(38,208,168,.3);
+  padding:1px 8px;border-radius:999px;align-self:flex-start;
+}
+.card-desc{font-size:13px;color:var(--txt-2);line-height:1.66;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--txt-3);border-top:1px dashed var(--line);padding-top:9px}
+.hot{color:var(--main);font-weight:800}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{
+  font-size:11px;color:var(--txt-2);background:var(--panel-2);
+  padding:1px 7px;border-radius:5px;
+}
+
+/* 动态列表 */
+.updates{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.update-row{
+  display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;
+  padding:12px 18px;border-bottom:1px solid var(--line);
+}
+.update-row:last-child{border-bottom:none}
+.update-row:hover{background:var(--panel-2)}
+.u-time{font-size:11.5px;font-weight:800;color:var(--main-2);letter-spacing:.02em}
+.u-main b{font-size:14px;font-weight:700;display:block}
+.u-main span{font-size:12.5px;color:var(--txt-3)}
+.u-tag{
+  font-size:11px;font-weight:700;color:var(--txt-2);border:1px solid var(--line);
+  padding:2px 9px;border-radius:999px;white-space:nowrap;
+}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 15px;transition:.18s;display:block;
+}
+.cat:hover{border-color:var(--accent);background:var(--panel-2)}
+.cat b{display:block;font-size:14.5px;margin-bottom:3px}
+.cat span{font-size:12px;color:var(--txt-3)}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;
+}
+.deep h3{
+  font-size:16.5px;margin:22px 0 9px;padding-left:12px;
+  border-left:3px solid var(--main);
+}
+.deep h3:first-child{margin-top:0}
+.deep p{color:var(--txt-2);font-size:14.5px;margin-bottom:10px}
+.deep ul{display:flex;flex-direction:column;gap:7px;margin:10px 0 16px}
+.deep li{
+  font-size:14px;color:var(--txt-2);padding-left:18px;position:relative;
+}
+.deep li::before{
+  content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;
+  border-radius:50%;background:var(--main-2);
+}
+.deep li b{color:var(--txt)}
+
+/* 指南步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 16px;position:relative;
+}
+.step-n{
+  font-size:26px;font-weight:900;color:transparent;-webkit-text-stroke:1.4px var(--main);
+  line-height:1;margin-bottom:10px;display:block;
+}
+.step h3{font-size:14.5px;margin-bottom:6px}
+.step p{font-size:13px;color:var(--txt-3);line-height:1.66}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:10px}
+details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0 16px;transition:.18s;
+}
+details[open]{border-color:rgba(255,77,125,.42);background:var(--panel-2)}
+summary{
+  list-style:none;cursor:pointer;padding:13px 30px 13px 0;font-size:14.5px;font-weight:700;
+  position:relative;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";position:absolute;right:0;top:11px;font-size:19px;font-weight:400;
+  color:var(--main);transition:.2s;
+}
+details[open] summary::after{content:"−"}
+details p{padding:0 0 14px;font-size:13.5px;color:var(--txt-2);line-height:1.75}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 15px;
+}
+.cmt-head{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:11.5px;font-weight:900;color:#1a0d18;
+}
+.cmt-head b{font-size:13px;font-weight:700}
+.cmt-head span{font-size:11px;color:var(--txt-3);margin-left:auto}
+.cmt p{font-size:13px;color:var(--txt-2);line-height:1.68}
+.cmt p em{font-style:normal;color:var(--main-2);font-weight:700}
+
+/* 资讯 */
+.news{display:flex;flex-direction:column;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.18s;
+}
+.news-item:hover{border-color:rgba(124,92,255,.5)}
+.news-item img{width:132px;height:100%;min-height:96px;object-fit:cover}
+.news-body{padding:13px 16px 13px 0}
+.news-body h3{font-size:14.5px;margin-bottom:5px}
+.news-body p{font-size:13px;color:var(--txt-3);line-height:1.65}
+.news-date{font-size:11.5px;color:var(--main-2);font-weight:800;margin-bottom:3px;display:block}
+
+/* 相关推荐 标签 */
+.recs{display:flex;flex-wrap:wrap;gap:9px}
+.recs a{
+  font-size:13px;font-weight:700;color:var(--txt-2);
+  background:var(--panel);border:1px solid var(--line);border-radius:999px;
+  padding:7px 15px;transition:.18s;
+}
+.recs a:hover{border-color:var(--main);color:var(--txt);background:var(--panel-2)}
+
+/* 榜单 */
+.rank-panel{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;
+}
+.rank-row{
+  display:flex;align-items:center;gap:12px;padding:12px 18px;
+  border-bottom:1px solid var(--line);
+}
+.rank-row:nth-child(odd){border-right:1px solid var(--line)}
+.rank-n{
+  font-size:15px;font-weight:900;color:var(--txt-3);width:22px;flex:none;text-align:center;
+  font-variant-numeric:tabular-nums;
+}
+.rank-row:nth-child(1) .rank-n{color:var(--main)}
+.rank-row:nth-child(2) .rank-n{color:var(--main-2)}
+.rank-row:nth-child(3) .rank-n{color:var(--accent)}
+.rank-row b{font-size:13.8px;font-weight:700;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank-row span{font-size:11.5px;color:var(--txt-3);white-space:nowrap}
+
+/* 筛选 */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.filters button{
+  background:var(--panel);border:1px solid var(--line);color:var(--txt-2);
+  border-radius:999px;padding:6px 15px;font-size:13px;font-weight:700;transition:.16s;
+}
+.filters button[aria-pressed="true"]{background:linear-gradient(135deg,var(--main),var(--main-2));color:#1a0d18;border-color:transparent}
+.empty{
+  padding:26px;text-align:center;color:var(--txt-3);font-size:14px;
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* 页脚 */
+.footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:40px 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;margin-bottom:28px}
+.foot-brand p{font-size:13px;color:var(--txt-3);line-height:1.75;margin-top:12px;max-width:300px}
+.foot-col h3{font-size:12px;letter-spacing:.12em;color:var(--txt-3);margin-bottom:11px;font-weight:800}
+.foot-col a{display:block;font-size:13px;color:var(--txt-2);padding:3px 0}
+.foot-col a:hover{color:var(--main)}
+.foot-bottom{
+  border-top:1px solid var(--line);padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12px;color:var(--txt-3);
+}
+.foot-bottom span{max-width:640px;line-height:1.7}
+
+/* 锚点偏移 */
+[id]{scroll-margin-top:calc(var(--notice-h) + var(--header-h) + 16px)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:1fr;gap:26px}
+  .hero-visual{height:330px;max-width:560px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:1fr}
+  .side{position:static;order:2}
+  .side .channel-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .side .channel-list a{background:var(--panel-2)}
+  .nav{display:none}
+  .search-box input{width:130px}
+}
+@media (max-width:740px){
+  .wrap{padding:0 15px}
+  .header .wrap{gap:10px}
+  .brand-text{font-size:16px}
+  .head-tools .btn-ghost{display:none}
+  .search-box input{width:104px}
+  .search-box input:focus{width:130px}
+  .hero{padding:30px 0 20px}
+  .hero-stats{gap:18px}
+  .hero-visual{height:270px}
+  .cards{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .rank-panel{grid-template-columns:1fr}
+  .rank-row:nth-child(odd){border-right:none}
+  .news-item{grid-template-columns:98px minmax(0,1fr)}
+  .news-item img{width:98px}
+  .news-body{padding:11px 12px 11px 0}
+  .update-row{grid-template-columns:56px minmax(0,1fr);gap:10px;padding:11px 14px}
+  .u-tag{display:none}
+  .deep{padding:20px 17px}
+  .overview{padding:19px 17px}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:22px}
+  .sec-head h2{font-size:19px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告 -->
+<div class="notice" role="region" aria-label="站内更新公告">
+  <div class="wrap">
+    <span class="notice-tag">今日更新</span>
+    <p>12 月 3 日新增 9 条片场花絮与 4 部新剧定档信息 ·《玫瑰暗号》第 18 集已上线</p>
+    <a href="#updates">查看全部</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="51短剧吃瓜首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff4d7d"/>
+            <stop offset="1" stop-color="#7c5cff"/>
+          </linearGradient>
+        </defs>
+        <rect x="3" y="7" width="34" height="26" rx="7" fill="url(#bg1)"/>
+        <path d="M16 15.5l9 4.5-9 4.5z" fill="#170d1c"/>
+        <circle cx="11" cy="12.5" r="1.7" fill="#170d1c" opacity=".55"/>
+        <circle cx="29" cy="12.5" r="1.7" fill="#170d1c" opacity=".55"/>
+      </svg>
+      <span class="brand-text">51短剧<em>吃瓜</em></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#overview">圈内概览</a>
+      <a href="#picks">热播精选</a>
+      <a href="#updates">最新动态</a>
+      <a href="#cats">分类入口</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">追剧指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">瓜友评论</a>
+      <a href="#rank">人气榜单</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-box">
+        <label class="sr-only" for="q">搜索短剧条目</label>
+        <input id="q" type="search" placeholder="搜剧名/演员" autocomplete="off">
+      </div>
+      <a class="btn btn-ghost" href="#rank">人气榜</a>
+      <a class="btn btn-main" href="#picks">开始吃瓜</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="hero-kicker"><i></i>短剧圈每日热点 · 更新至 2026.12.03</span>
+        <h1>51短剧吃瓜</h1>
+        <p class="hero-lead">
+          把短剧圈每天发生的事拆开讲清楚：<strong>哪部新剧定档、哪一集反转上了热搜、哪对演员二搭有实锤、哪条片场传闻是误读</strong>。从竖屏爽剧到精品短剧，从平台排播到演员动向，一条条对上号再下结论。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#picks">看今日热播精选</a>
+          <a class="btn btn-ghost" href="#updates">最新 12 条动态</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>186</b><span>在追条目</span></div>
+          <div><b>42</b><span>本周新瓜</span></div>
+          <div><b>9</b><span>待播新剧</span></div>
+          <div><b>2.4万</b><span>瓜友讨论</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <span class="hero-badge">今晚 20:00 直播</span>
+        <div class="screen s1">
+          <img src="https://picsum.photos/seed/duanju-rose18/400/300" alt="《玫瑰暗号》第 18 集剧照" width="400" height="300">
+          <div class="screen-cap"><span>热播 TOP1</span>玫瑰暗号 · 第 18 集</div>
+        </div>
+        <div class="screen s2">
+          <img src="https://picsum.photos/seed/duanju-changan07/400/300" alt="《长安小厨娘》片场花絮封面" width="400" height="300">
+          <div class="screen-cap"><span>片场花絮</span>长安小厨娘</div>
+        </div>
+        <div class="screen s3">
+          <img src="https://picsum.photos/seed/duanju-suspect12/400/300" alt="《替身疑云》悬疑短剧海报" width="400" height="300">
+          <div class="screen-cap"><span>新剧定档</span>替身疑云 12.08</div>
+        </div>
+        <div class="screen s4">
+          <img src="https://picsum.photos/seed/duanju-live05/400/300" alt="短剧演员直播连麦现场" width="400" height="300">
+          <div class="screen-cap"><span>连麦</span>主演陪看</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="layout">
+
+      <!-- 左侧频道栏 -->
+      <aside class="side" aria-label="频道导航">
+        <div class="side-card">
+          <h2>频道分类</h2>
+          <nav class="channel-list" aria-label="频道列表">
+            <a href="#cats">都市逆袭 <i>32</i></a>
+            <a href="#cats">古装权谋 <i>21</i></a>
+            <a href="#cats">悬疑推理 <i>18</i></a>
+            <a href="#cats">甜宠恋爱 <i>27</i></a>
+            <a href="#cats">家庭伦理 <i>14</i></a>
+            <a href="#cats">职场商战 <i>11</i></a>
+            <a href="#cats">年代情感 <i>9</i></a>
+            <a href="#cats">奇幻脑洞 <i>8</i></a>
+            <a href="#updates">定档日历 <i>新</i></a>
+            <a href="#comments">瓜友讨论 <i>热</i></a>
+          </nav>
+        </div>
+        <div class="side-card">
+          <h2>本周吃瓜提示</h2>
+          <p class="side-note">
+            <b>12.05</b>《玫瑰暗号》大结局点映<br>
+            <b>12.08</b>《替身疑云》全网上线<br>
+            <b>12.11</b> 短剧年度盛典红毯直播
+          </p>
+        </div>
+      </aside>
+
+      <!-- 主内容 -->
+      <div>
+
+        <!-- 1 领域概览 -->
+        <section class="section" id="overview">
+          <div class="sec-head">
+            <h2>短剧圈现在在发生什么<span>OVERVIEW</span></h2>
+          </div>
+          <div class="overview">
+            <p>
+              短剧这两年从“竖屏爽剧”长成了一条完整的内容链：单集 1—3 分钟，一部 60—100 集，题材集中在都市逆袭、古装权谋、甜宠恋爱、悬疑推理几条主线。平台侧分成免费观看带广告和付费解锁两种模式，排播节奏普遍是“先放前 10 集试水，数据好就加更”。所以判断一部剧值不值得追，先看它的更新节奏和完播口碑，比看海报靠谱。
+            </p>
+            <p>
+              眼下值得关注的具体内容有几类：<strong>《玫瑰暗号》</strong>正在收官冲刺，第 18 集的身份反转把讨论度推到本周最高；<strong>《长安小厨娘》</strong>靠美食加轻权谋的混搭跑出黑马曲线；<strong>《替身疑云》</strong>定档 12 月 8 日，是近期少见的纯悬疑向作品。演员层面，短剧演员的“二搭”“三搭”已经成为固定话题，片场花絮和直播连麦往往比正片更容易出圈。
+            </p>
+            <p>
+              <em>吃瓜的正确姿势是先分清信息层级</em>：平台官宣、剧组通告属于硬信息；演员直播里的一句话、路透图属于半信源；营销号拼接的“知情人士透露”基本只能当氛围。下面每个板块都按这个标准标注了内容性质。
+            </p>
+          </div>
+        </section>
+
+        <!-- 2 精选内容推荐 -->
+        <section class="section" id="picks">
+          <div class="sec-head">
+            <h2>今日热播精选 9 部<span>精选</span></h2>
+            <p>按本周讨论热度排序，含正在更新与刚完结的条目</p>
+          </div>
+          <div class="filters" role="group" aria-label="按类型筛选精选条目">
+            <button type="button" data-filter="all" aria-pressed="true">全部</button>
+            <button type="button" data-filter="都市" aria-pressed="false">都市逆袭</button>
+            <button type="button" data-filter="古装" aria-pressed="false">古装</button>
+            <button type="button" data-filter="悬疑" aria-pressed="false">悬疑</button>
+            <button type="button" data-filter="甜宠" aria-pressed="false">甜宠</button>
+          </div>
+          <div class="cards" id="pickGrid">
+
+            <article class="card" data-type="都市">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/duanju-rose18/400/300" alt="《玫瑰暗号》都市悬爱短剧封面" width="400" height="300" loading="lazy">
+                <span class="card-rank">热度 1</span>
+              </div>
+              <div class="card-body">
+                <span class="card-type">都市悬爱</span>
+                <h3>玫瑰暗号</h3>
+                <p class="card-desc">女主以假身份进入集团查旧案，第 18 集揭出双胞胎替身设定。节奏快、反转密集，适合喜欢边看边推线索的观众。</p>
+                <div class="tags"><span>身份反转</span><span>商战</span><span>双胞胎</span></div>
+                <div class="card-meta"><span>更新至 18 集</span><span class="hot">热度 98.6</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-type="古装">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/duanju-changan07/400/300" alt="《长安小厨娘》古装美食短剧封面" width="400" height="300" loading="lazy">
+                <span class="card-rank">热度 2</span>
+              </div>
+              <div class="card-body">
+                <span class="card-type">古装轻喜</span>
+                <h3>长安小厨娘</h3>
+                <p class="card-desc">市井厨娘靠一道胡麻饼卷入东市商户之争，美食镜头占比高，权谋线轻。追起来不费脑，适合下饭。</p>
+                <div class="tags"><span>美食</span><span>市井</span><span>轻权谋</span></div>
+                <div class="card-meta"><span>更新至 26 集</span><span class="hot">热度 95.2</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-type="悬疑">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/duanju-suspect12/400/300" alt="《替身疑云》悬疑短剧定档海报" width="400" height="300" loading="lazy">
+                <span class="card-rank">待播</span>
+              </div>
+              <div class="card-body">
+                <span class="card-type">悬疑推理</span>
+                <h3>替身疑云</h3>
+                <p class="card-desc">12 月 8 日上线，一起坠楼案牵扯出三名互不相识的“同一人”。纯推理结构，官方称全剧无感情线。</p>
+                <div class="tags"><span>本格推理</span><span>定档1208</span><span>无感情线</span></div>
+                <div class="card-meta"><span>预约 12.4 万</span><span class="hot">期待 94.1</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-type="甜宠">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/duanju-sweet33/400/300" alt="《先婚后爱备忘录》甜宠短剧封面" width="400" height="300" loading="lazy">
+                <span class="card-rank">热度 4</span>
+              </div>
+              <div class="card-body">
+                <span class="card-type">甜宠恋爱</span>
+                <h3>先婚后爱备忘录</h3>
+                <p class="card-desc">契约婚姻开局，靠一本共享备忘录推进感情线，台词生活化。第 14 集的“备忘录吵架”被剪成大量二创。</p>
+                <div class="tags"><span>契约婚姻</span><span>生活流</span><span>二创多</span></div>
+                <div class="card-meta"><span>更新至 22 集</span><span class="hot">热度 91.7</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-type="都市">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/duanju-chengshi15/400/300" alt="《城南旧事新编》都市情感短剧封面" width="400" height="300" loading="lazy">
+                <span class="card-rank">热度 5</span>
+              </div>
+              <div class="card-body">
+                <span class="card-type">都市情感</span>
+                <h3>城南旧事新编</h3>
+                <p class="card-desc">老城区拆迁背景下的三户人家，讲邻里与代际。短剧里少见的慢节奏，前三集需要耐心，第 6 集后进入状态。</p>
+                <div class="tags"><span>现实主义</span><span>群像</span><span>慢热</span></div>
+                <div class="card-meta"><span>已完结 48 集</span><span class="hot">口碑 8.9</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-type="古装">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/duanju-gong09/400/300" alt="《凤印》古装权谋短剧封面" width="400" height="300" loading="lazy">
+                <span class="card-rank">热度 6</span>
+              </div>
+              <div class="card-body">
+                <span class="card-type">古装权谋</span>
+                <h3>凤印</h3>
+                <p class="card-desc">以一枚掌印为线索的宫斗线，台词密度大，人物关系需要边看边记。适合喜欢盘逻辑、不怕信息量大的观众。</p>
+                <div class="tags"><span>宫斗</span><span>高信息量</span><span>台词向</span></div>
+                <div class="card-meta"><span>更新至 31 集</span><span class="hot">热度 89.3</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-type="悬疑">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/duanju-night44/400/300" alt="《第七个夜班》悬疑惊悚短剧封面" width="400" height="300" loading="lazy">
+                <span class="card-rank">热度 7</span>
+              </div>
+              <div class="card-body">
+                <span class="card-type">悬疑惊悚</span>
+                <h3>第七个夜班</h3>
+                <p class="card-desc">医院夜班护士连续七晚遇到同一病人，单集结尾都留钩子。氛围靠灯光和音效做，不靠血腥镜头。</p>
+                <div class="tags"><span>闭环叙事</span><span>氛围向</span><span>轻惊悚</span></div>
+                <div class="card-meta"><span>已完结 36 集</span><span class="hot">口碑 8.6</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-type="甜宠">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/duanju-campus21/400/300" alt="《转学第一天》校园甜宠短剧封面" width="400" height="300" loading="lazy">
+                <span class="card-rank">热度 8</span>
+              </div>
+              <div class="card-body">
+                <span class="card-type">校园甜宠</span>
+                <h3>转学第一天</h3>
+                <p class="card-desc">转学生与同桌从互怼到互相补课，主打日常细节。年轻演员居多，弹幕互动量在同档期里偏高。</p>
+                <div class="tags"><span>校园</span><span>同桌</span><span>新人主演</span></div>
+                <div class="card-meta"><span>更新至 17 集</span><span class="hot">热度 87.5</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-type="都市">
+              <div class="card-cover">
+                <img src="https://picsum.photos/seed/duanju-office28/400/300" alt="《我要当总监》职场商战短剧封面" width="400" height="300" loading="lazy">
+                <span class="card-rank">热度 9</span>
+              </div>
+              <div class="card-body">
+                <span class="card-type">职场商战</span>
+                <h3>我要当总监</h3>
+                <p class="card-desc">以一场年度提案竞标为主线的职场剧，会议室戏份占比超过一半。行业细节被从业者讨论得比较多。</p>
+                <div class="tags"><span>职场</span><span>提案竞标</span><span>行业细节</span></div>
+                <div class="card-meta"><span>更新至 20 集</span><span class="hot">热度 86.0</span></div>
+              </div>
+            </article>
+
+          </div>
+          <div class="empty" id="pickEmpty" hidden>没有匹配这个类型的条目，换个筛选试试。</div>
+        </section>
+
+        <!-- 3 最新动态 -->
+        <section class="section" id="updates">
+          <div class="sec-head">
+            <h2>最新更新与片场动态<span>动态</span></h2>
+            <p>12 条，按时间倒序，标注信息性质</p>
+          </div>
+          <div class="updates">
+            <div class="update-row"><span class="u-time">今日 18:20</span><div class="u-main"><b>《玫瑰暗号》第 18 集上线</b><span>双胞胎替身设定揭晓，官方同步放出主创陪看直播预约</span></div><span class="u-tag">平台官宣</span></div>
+            <div class="update-row"><span class="u-time">今日 16:05</span><div class="u-main"><b>《替身疑云》定档 12 月 8 日</b><span>发布 90 秒正片预告，确认全剧 40 集、单集 2 分钟</span></div><span class="u-tag">平台官宣</span></div>
+            <div class="update-row"><span class="u-time">今日 14:40</span><div class="u-main"><b>《长安小厨娘》加更至每周 6 集</b><span>原定每周 4 集，因完播率走高调整排播</span></div><span class="u-tag">排播调整</span></div>
+            <div class="update-row"><span class="u-time">今日 11:12</span><div class="u-main"><b>《凤印》女主片场花絮释出</b><span>一条 47 秒的台词失误合集，两小时内转发破万</span></div><span class="u-tag">片场花絮</span></div>
+            <div class="update-row"><span class="u-time">今日 09:30</span><div class="u-main"><b>《先婚后爱备忘录》二搭传闻</b><span>两位主演同日出现在同一影视基地，双方工作室均未回应</span></div><span class="u-tag">待核实</span></div>
+            <div class="update-row"><span class="u-time">昨日 21:05</span><div class="u-main"><b>《第七个夜班》完结</b><span>结局采用首尾呼应结构，评论区出现两派解读</span></div><span class="u-tag">正片完结</span></div>
+            <div class="update-row"><span class="u-time">昨日 19:48</span><div class="u-main"><b>短剧年度盛典公布红毯名单</b><span>12 月 11 日举行，共 26 部作品主创确认出席</span></div><span class="u-tag">活动通告</span></div>
+            <div class="update-row"><span class="u-time">昨日 15:20</span><div class="u-main"><b>《我要当总监》行业顾问访谈上线</b><span>剧组请的真实从业者讲解提案戏份的设计依据</span></div><span class="u-tag">幕后内容</span></div>
+            <div class="update-row"><span class="u-time">昨日 10:02</span><div class="u-main"><b>《转学第一天》主演直播连麦</b><span>两位新人演员回应“演技青涩”评价，直播峰值 3.1 万人</span></div><span class="u-tag">直播回放</span></div>
+            <div class="update-row"><span class="u-time">12.01 17:35</span><div class="u-main"><b>《城南旧事新编》上线导演剪辑版</b><span>补回 4 集拆迁谈判戏份，总集数由 44 增至 48</span></div><span class="u-tag">版本更新</span></div>
+            <div class="update-row"><span class="u-time">12.01 12:10</span><div class="u-main"><b>某营销号“封杀名单”被证伪</b><span>涉及 3 部在更短剧，平台方与剧组均已辟谣</span></div><span class="u-tag">辟谣</span></div>
+            <div class="update-row"><span class="u-time">11.30 20:15</span><div class="u-main"><b>《玫瑰暗号》大结局点映开启</b><span>12 月 5 日提前解锁最后 4 集，需单独预约</span></div><span class="u-tag">平台官宣</span></div>
+          </div>
+        </section>
+
+        <!-- 4 分类入口 -->
+        <section class="section" id="cats">
+          <div class="sec-head">
+            <h2>按类型找剧<span>分类</span></h2>
+            <p>8 个常用垂类，点进去看该类型下的在更与完结条目</p>
+          </div>
+          <div class="cats">
+            <a class="cat" href="#picks"><b>都市逆袭</b><span>职场、复仇、身份反转</span></a>
+            <a class="cat" href="#picks"><b>古装权谋</b><span>宫斗、朝堂、宅斗</span></a>
+            <a class="cat" href="#picks"><b>悬疑推理</b><span>本格、社会派、惊悚</span></a>
+            <a class="cat" href="#picks"><b>甜宠恋爱</b><span>校园、契约、先婚后爱</span></a>
+            <a class="cat" href="#picks"><b>家庭伦理</b><span>代际、婚姻、邻里</span></a>
+            <a class="cat" href="#picks"><b>职场商战</b><span>提案、竞标、创业</span></a>
+            <a class="cat" href="#picks"><b>年代情感</b><span>八九十年代、厂矿、知青</span></a>
+            <a class="cat" href="#picks"><b>奇幻脑洞</b><span>循环、穿越、设定流</span></a>
+          </div>
+        </section>
+
+        <!-- 5 深度解析 -->
+        <section class="section" id="deep">
+          <div class="sec-head">
+            <h2>短剧怎么挑、怎么看、怎么判断值不值<span>深度</span></h2>
+          </div>
+          <div class="deep">
+            <h3>竖屏爽剧与精品短剧，差别到底在哪</h3>
+            <p>
+              两者最直观的区别是单集时长与信息密度。竖屏爽剧单集 60—90 秒，每集必须完成一次情绪兑现，所以反转密度高、铺垫少；精品短剧单集 2—3 分钟，允许用两到三集铺一条支线，人物动机更完整。同一部剧里也可能两种手法混用——《玫瑰暗号》前 10 集是典型爽剧节奏，第 12 集之后明显放慢，开始补人物前史。
+            </p>
+            <p>判断一部剧偏哪一边，看三个具体信号：</p>
+            <ul>
+              <li><b>单集结尾</b>：每集都卡在冲突爆点，多为爽剧；偶尔以生活场景收尾，多为精品向。</li>
+              <li><b>配角戏份</b>：配角只负责递道具和喊台词，是爽剧；配角有自己的动机线，是精品向。</li>
+              <li><b>台词长度</b>：超过 3 句连续对白就切镜头的，通常靠节奏取胜；允许一段完整对话的，更看重表演。</li>
+            </ul>
+
+            <h3>更新节奏里的信息量</h3>
+            <p>
+              排播方式本身就是信号。首更放 10 集、之后每周 4 集，是平台的常规试水；一旦完播率过线就加更，像《长安小厨娘》从每周 4 集提到 6 集，说明数据确实好。反过来，原本说好日更却突然停更两三天，多数是后期或审核问题，这时候网上的“下架”传闻先别急着信。
+            </p>
+            <p>
+              另一条线索是点映。《玫瑰暗号》把最后 4 集做成 12 月 5 日单独预约的点映，说明平台对结局有把握，愿意提前收一波付费。这类操作通常伴随主创陪看直播，属于可以预期的宣发动作，不是“出事了”。
+            </p>
+
+            <h3>片场花絮与路透的可信度分层</h3>
+            <p>短剧圈的信息噪音比长剧更密，因为制作周期短、物料多、演员直播频繁。按可信度可以分三层：</p>
+            <ul>
+              <li><b>硬信息</b>：平台定档公告、剧组官方通告、正片上线。可以直接当事实用。</li>
+              <li><b>半信源</b>：演员直播里的一句话、官方放出的花絮、主创访谈。需要结合上下文，容易被截取断章。</li>
+              <li><b>氛围信息</b>：营销号拼接的“知情人士”、无出处的路透图、同名同框即“二搭”。当谈资可以，别当结论。</li>
+            </ul>
+            <p>
+              举个具体的例子：《先婚后爱备忘录》两位主演同日出现在同一影视基地，这只能说明行程重合，不能推出二搭。真正的二搭信号是双方工作室同步官宣，或者新剧备案信息里出现同一组主演名字。
+            </p>
+
+            <h3>同类型条目怎么横向比较</h3>
+            <p>
+              拿悬疑类来说，《替身疑云》主打本格推理，靠线索公平性和解答严密性取胜；《第七个夜班》是氛围向，重点在单集的压迫感和结尾钩子。前者适合喜欢暂停回看、自己列嫌疑人表的观众；后者适合一次刷完、追求情绪起伏的观众。用同一套标准去评价两部剧，结论一定失真。
+            </p>
+          </div>
+        </section>
+
+        <!-- 6 追剧指南 -->
+        <section class="section" id="guide">
+          <div class="sec-head">
+            <h2>四步追剧路径<span>指南</span></h2>
+            <p>从第一次接触短剧，到能自己判断一部剧值不值得投入时间</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <span class="step-n">01</span>
+              <h3>先定类型，再挑条目</h3>
+              <p>别一上来就按热度榜刷。先想清楚今晚是想看爽感还是想看推理，都市逆袭和悬疑推理的观剧状态完全不同。</p>
+            </div>
+            <div class="step">
+              <span class="step-n">02</span>
+              <h3>看前三集定去留</h3>
+              <p>短剧前三集基本会把核心设定和主角动机交代完。三集之内没有让你想点下一集的钩子，后面大概率也不会有了。</p>
+            </div>
+            <div class="step">
+              <span class="step-n">03</span>
+              <h3>查更新节奏再决定追更</h3>
+              <p>日更剧适合追，周更剧适合攒。已经完结的条目优先看口碑，在更的条目优先看排播是否稳定。</p>
+            </div>
+            <div class="step">
+              <span class="step-n">04</span>
+              <h3>对照评论但别被带跑</h3>
+              <p>评论区的解读能补充细节，但两极评价往往说明这部剧有明确取舍。先看分歧点是不是你在意的部分。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7 FAQ -->
+        <section class="section" id="faq">
+          <div class="sec-head">
+            <h2>瓜友常问的 6 个问题<span>FAQ</span></h2>
+          </div>
+          <div class="faq">
+            <details open>
+              <summary>短剧一般多久更新一次？</summary>
+              <p>常见有三种：日更（每天 1—2 集）、周更（每周 4—6 集）、一次性放全集。都市逆袭类多为日更抢热度，悬疑和精品向更常用周更。《长安小厨娘》目前是每周 6 集，《玫瑰暗号》收官阶段改成了日更。</p>
+            </details>
+            <details>
+              <summary>竖屏爽剧和精品短剧有什么区别？</summary>
+              <p>核心差别在信息密度和铺垫长度。爽剧单集 60—90 秒，每集必须有一次情绪兑现；精品短剧单集 2—3 分钟，允许用多集铺支线。看单集结尾是否都卡在爆点，是最快的判断方法。</p>
+            </details>
+            <details>
+              <summary>第一次看短剧，从哪部开始比较合适？</summary>
+              <p>如果平时看长剧多，建议从《城南旧事新编》或《第七个夜班》入手，节奏接近传统剧集；如果只想放松，《长安小厨娘》和《先婚后爱备忘录》门槛最低；想体验短剧反转密度，《玫瑰暗号》是当下的代表样本。</p>
+            </details>
+            <details>
+              <summary>《替身疑云》和《第七个夜班》都是悬疑，怎么选？</summary>
+              <p>《替身疑云》是本格推理，线索给得公平，适合喜欢自己推凶手的观众；《第七个夜班》是氛围惊悚，重点在单集压迫感，适合一次刷完。《替身疑云》12 月 8 日才上线，《第七个夜班》已完结可直接看。</p>
+            </details>
+            <details>
+              <summary>短剧的评分和热度一般怎么看？</summary>
+              <p>热度反映的是当下播放和讨论量，更新期会明显偏高；评分更看长期口碑。已经完结的剧优先看评分，《城南旧事新编》8.9、《第七个夜班》8.6 都属于完结后稳定的分数。在更剧两个指标要一起看。</p>
+            </details>
+            <details>
+              <summary>演员“二搭”的传闻怎么判断真假？</summary>
+              <p>可靠信号只有两个：双方工作室同步官宣，或新剧备案信息里出现同一组主演。同框、同日出现在同一影视基地、直播里一句模糊回应，都不能作为依据。《先婚后爱备忘录》那对目前的传闻就属于待核实状态。</p>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8 评论 -->
+        <section class="section" id="comments">
+          <div class="sec-head">
+            <h2>瓜友在聊什么<span>评论</span></h2>
+            <p>14 条，来自不同条目的讨论区</p>
+          </div>
+          <div class="comments">
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#ff4d7d">柠</span><b>柠檬不加冰</b><span>2 分钟前</span></div><p>《玫瑰暗号》第 18 集那个替身设定，其实第 6 集就埋了伏笔，回看才发现女主桌上那张照片是两个人。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#ff8a3d">老</span><b>老陈看剧</b><span>11 分钟前</span></div><p>《长安小厨娘》加更是好事，但希望别为了赶进度把美食镜头砍了，那才是这剧的看点。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7c5cff">推</span><b>推理爱好者小周</b><span>25 分钟前</span></div><p>《替身疑云》预告里给的三个时间点很关键，如果是本格，正片应该会解释清楚，先预约了。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#26d0a8">下</span><b>下饭选手</b><span>40 分钟前</span></div><p>《先婚后爱备忘录》第 14 集备忘录吵架那段我看了三遍，台词写得比很多长剧自然。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#ff4d7d">路</span><b>路过打酱油</b><span>1 小时前</span></div><p>《凤印》台词太密了，我边看边记人物关系，感觉像在考试，但确实停不下来。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#ff8a3d">夜</span><b>夜班护士小林</b><span>1 小时前</span></div><p>《第七个夜班》的医院细节做得挺认真，至少没有把护士站拍成办公室。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7c5cff">南</span><b>城南老住户</b><span>2 小时前</span></div><p>《城南旧事新编》导演剪辑版补的谈判戏很值，原版那段确实断得太突然了。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#26d0a8">职</span><b>职场老王</b><span>2 小时前</span></div><p>《我要当总监》的提案戏还算真实，就是节奏比现实快太多。现实里一个提案能开三次会。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#ff4d7d">校</span><b>校园剧爱好者</b><span>3 小时前</span></div><p>《转学第一天》两位主演确实青涩，但那种青涩挺符合角色的，比硬凹成熟好。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#ff8a3d">吃</span><b>吃瓜不站队</b><span>3 小时前</span></div><p>“封杀名单”那个辟谣来得挺快，营销号那条我刷到过，一看就没有出处。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7c5cff">二</span><b>二刷选手</b><span>4 小时前</span></div><p>《玫瑰暗号》前 10 集和后 8 集节奏差别挺明显，不过我觉得放慢之后人物立住了，不算缺点。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#26d0a8">中</span><b>中立观察员</b><span>4 小时前</span></div><p>《长安小厨娘》权谋线确实偏弱，但人家定位就是轻喜，拿权谋标准要求它有点苛刻。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#ff4d7d">追</span><b>追更困难户</b><span>5 小时前</span></div><p>求一份 12 月定档表，现在同时在追三部，怕时间撞上。</p></div>
+            <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#ff8a3d">冷</span><b>冷静吃瓜</b><span>6 小时前</span></div><p>二搭传闻等官宣再说吧，去年也有过同框就被写成二搭，最后什么都没发生。</p></div>
+          </div>
+        </section>
+
+        <!-- 9 相关资讯 -->
+        <section class="section" id="news">
+          <div class="sec-head">
+            <h2>圈内资讯 6 条<span>资讯</span></h2>
+          </div>
+          <div class="news">
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/duanju-news61/600/400" alt="短剧年度盛典红毯名单公布现场图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <span class="news-date">2026-12-03</span>
+                <h3>短剧年度盛典公布 26 部入围作品</h3>
+                <p>《玫瑰暗号》《长安小厨娘》《第七个夜班》等在列，12 月 11 日红毯直播，主创出席名单已确认。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/duanju-news62/600/400" alt="悬疑短剧排播趋势数据图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <span class="news-date">2026-12-02</span>
+                <h3>悬疑类短剧 12 月集中上线，共 7 部</h3>
+                <p>本月悬疑向新剧数量创近半年新高，《替身疑云》打头阵，多部采用周更加结局点映的排播组合。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/duanju-news63/600/400" alt="短剧付费解锁模式调整说明配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <span class="news-date">2026-12-01</span>
+                <h3>部分平台调整短剧解锁规则</h3>
+                <p>前 15 集免费、后续按集解锁成为新默认，已购用户不受影响，具体以各平台公告为准。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/duanju-news64/600/400" alt="新人演员短剧出道讨论配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <span class="news-date">2026-11-30</span>
+                <h3>新人演员经短剧出道的比例继续上升</h3>
+                <p>《转学第一天》两位主演均为首次担纲，社区讨论集中在“短剧是否已成新人主要入口”。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/duanju-news65/600/400" alt="导演剪辑版上线讨论配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <span class="news-date">2026-11-29</span>
+                <h3>《城南旧事新编》导演剪辑版上线引讨论</h3>
+                <p>补回 4 集戏份后总集数增至 48，观众对“短剧是否需要导演剪辑版”出现明显分歧。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/duanju-news66/600/400" alt="片场花絮内容增长趋势配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <span class="news-date">2026-11-28</span>
+                <h3>片场花絮成短剧宣发主战场</h3>
+                <p>多部在更短剧把花絮更新频率提到与正片同步，《凤印》一条失误合集两小时转发破万。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10 相关推荐 -->
+        <section class="section" id="recs">
+          <div class="sec-head">
+            <h2>延伸方向<span>推荐</span></h2>
+            <p>不是当下热播条目，而是顺着类型往下挖的方向</p>
+          </div>
+          <div class="recs">
+            <a href="#picks">双胞胎替身设定的短剧</a>
+            <a href="#picks">美食加轻权谋的混搭</a>
+            <a href="#picks">本格推理向短剧</a>
+            <a href="#picks">已完结高口碑现实主义</a>
+            <a href="#picks">新人主演的校园甜宠</a>
+            <a href="#picks">会议室戏份多的职场剧</a>
+            <a href="#deep">短剧信息可信度分层</a>
+            <a href="#guide">一周追更排期方法</a>
+          </div>
+        </section>
+
+        <!-- 11 人气榜单 -->
+        <section class="section" id="rank">
+          <div class="sec-head">
+            <h2>本周人气榜前 10<span>榜单</span></h2>
+            <p>综合播放、完播与讨论量，统计截至 12 月 3 日 18:00</p>
+          </div>
+          <div class="rank-panel">
+            <div class="rank-row"><span class="rank-n">1</span><b>玫瑰暗号</b><span>热度 98.6</span></div>
+            <div class="rank-row"><span class="rank-n">2</span><b>长安小厨娘</b><span>热度 95.2</span></div>
+            <div class="rank-row"><span class="rank-n">3</span><b>替身疑云</b><span>期待 94.1</span></div>
+            <div class="rank-row"><span class="rank-n">4</span><b>先婚后爱备忘录</b><span>热度 91.7</span></div>
+            <div class="rank-row"><span class="rank-n">5</span><b>城南旧事新编</b><span>口碑 8.9</span></div>
+            <div class="rank-row"><span class="rank-n">6</span><b>凤印</b><span>热度 89.3</span></div>
+            <div class="rank-row"><span class="rank-n">7</span><b>第七个夜班</b><span>口碑 8.6</span></div>
+            <div class="rank-row"><span class="rank-n">8</span><b>转学第一天</b><span>热度 87.5</span></div>
+            <div class="rank-row"><span class="rank-n">9</span><b>我要当总监</b><span>热度 86.0</span></div>
+            <div class="rank-row"><span class="rank-n">10</span><b>夜行列车</b><span>热度 84.4</span></div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- 页脚 -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="3" y="7" width="34" height="26" rx="7" fill="url(#bg1)"/>
+            <path d="M16 15.5l9 4.5-9 4.5z" fill="#170d1c"/>
+          </svg>
+          <span class="brand-text">51短剧<em>吃瓜</em></span>
+        </div>
+        <p>把短剧圈的每日动态拆开讲清楚：热播条目、定档排播、片场花絮、演员动向，一条条对上号再下结论。</p>
+      </div>
+      <div class="foot-col">
+        <h3>内容分区</h3>
+        <a href="#picks">热播精选</a>
+        <a href="#updates">最新动态</a>
+        <a href="#cats">类型分类</a>
+        <a href="#rank">人气榜单</a>
+      </div>
+      <div class="foot-col">
+        <h3>阅读与判断</h3>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">追剧路径</a>
+        <a href="#faq">常见问答</a>
+        <a href="#news">圈内资讯</a>
+      </div>
+      <div class="foot-col">
+        <h3>社区</h3>
+        <a href="#comments">瓜友评论</a>
+        <a href="#recs">延伸方向</a>
+        <a href="#overview">圈内概览</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>本站为短剧内容资讯与社区讨论站点，条目热度、评分、评论均为示例数据，用于呈现页面结构与阅读体验；具体排播与解锁规则请以各平台官方公告为准。</span>
+      <span>© 2026 51短剧吃瓜</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 分类筛选
+  var btns = document.querySelectorAll('.filters button');
+  var cards = document.querySelectorAll('#pickGrid .card');
+  var empty = document.getElementById('pickEmpty');
+  btns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all') || (card.getAttribute('data-type') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      empty.hidden = shown > 0;
+    });
+  });
+
+  // 本地搜索：匹配卡片标题、描述、标签，或动态条目
+  var input = document.getElementById('q');
+  var updateRows = document.querySelectorAll('.update-row');
+  input.addEventListener('input', function(){
+    var kw = input.value.trim().toLowerCase();
+    var shownCards = 0;
+    cards.forEach(function(card){
+      var txt = card.textContent.toLowerCase();
+      var ok = !kw || txt.indexOf(kw) > -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shownCards++;
+    });
+    // 若搜索词命中动态，把当前筛选回归全部
+    if(kw){
+      btns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-filter')==='all' ? 'true':'false'); });
+    }
+    empty.hidden = shownCards > 0;
+    if(shownCards === 0){
+      empty.textContent = '没有找到与“' + input.value.trim() + '”相关的条目，试试剧名或类型词。';
+    } else {
+      empty.textContent = '没有匹配这个类型的条目，换个筛选试试。';
+    }
+    updateRows.forEach(function(row){
+      var t = row.textContent.toLowerCase();
+      row.style.display = (!kw || t.indexOf(kw) > -1) ? '' : 'none';
+    });
+  });
+})();
+</script>
+</body>
+              </html>

@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二次元美少女_动漫少女角色图鉴_日系插画风格赏析</title>
+<meta name="description" content="二次元美少女专题站，汇集动漫少女角色图鉴、日系插画风格赏析、角色设定解读与同人创作指南，带你读懂二次元美少女的美学与故事。">
+<meta name="keywords" content="二次元美少女,动漫少女,日系插画,角色图鉴,二次元角色">
+<meta property="og:title" content="二次元美少女_动漫少女角色图鉴_日系插画风格赏析">
+<meta property="og:description" content="汇集动漫少女角色图鉴、日系插画风格赏析与角色设定解读，读懂二次元美少女的美学与故事。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --c-primary:#6a4cff;
+  --c-primary-dark:#4b32c9;
+  --c-accent:#ff6fa5;
+  --c-accent-soft:#ffd9e7;
+  --c-ink:#1d1b2e;
+  --c-ink-soft:#4a4763;
+  --c-line:#e3e0f5;
+  --c-bg:#f7f6fd;
+  --c-card:#ffffff;
+  --c-mint:#3ddad7;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(56,42,120,.10);
+  --shadow-hover:0 18px 44px rgba(56,42,120,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+::selection{background:var(--c-accent-soft);color:var(--c-primary-dark);}
+
+/* ---------- 头部 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:900;letter-spacing:.02em;
+  color:var(--c-primary-dark);
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#fff 0 18%,var(--c-accent) 20% 48%,var(--c-primary) 50% 100%);
+  box-shadow:0 4px 14px rgba(106,76,255,.35);
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;width:2.6rem;height:2.6rem;border-radius:12px;
+  border:1px solid var(--c-line);background:#fff;
+  font-size:1.15rem;color:var(--c-primary-dark);
+}
+.main-nav ul{display:flex;gap:.3rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  font-size:.94rem;font-weight:600;color:var(--c-ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:var(--c-primary);color:#fff;outline:none;
+}
+.search-wrap{
+  display:flex;align-items:center;gap:.4rem;
+  border:1.5px solid var(--c-line);border-radius:999px;
+  padding:.28rem .4rem .28rem .9rem;background:#fff;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap:focus-within{border-color:var(--c-primary);box-shadow:0 0 0 4px rgba(106,76,255,.12);}
+.search-wrap input{
+  border:none;outline:none;background:transparent;width:8.5rem;
+  font-size:.9rem;color:var(--c-ink);padding:.2rem 0;
+}
+.search-btn{
+  width:2rem;height:2rem;border-radius:50%;
+  background:var(--c-primary);color:#fff;font-size:.9rem;
+  display:flex;align-items:center;justify-content:center;
+  transition:transform .2s,background .2s;
+}
+.search-btn:hover{background:var(--c-primary-dark);transform:scale(1.06);}
+
+/* ----------  Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 12% -10%,rgba(106,76,255,.22),transparent 60%),
+    radial-gradient(900px 480px at 92% 8%,rgba(255,111,165,.22),transparent 62%),
+    linear-gradient(160deg,#fbfaff 0%,#f2eeff 55%,#fff0f6 100%);
+  border-bottom:1px solid var(--c-line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:4rem 1.2rem 3.4rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+}
+.hero-badge{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--c-primary-dark);background:#fff;border:1px solid var(--c-line);
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);
+  margin-bottom:1rem;color:var(--c-ink);
+}
+.hero h1 span{color:var(--c-primary);}
+.hero-lead{font-size:1.03rem;color:var(--c-ink-soft);max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--c-primary),#8b74ff);color:#fff;box-shadow:0 10px 24px rgba(106,76,255,.32);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(106,76,255,.4);}
+.btn-ghost{background:#fff;color:var(--c-primary-dark);border:1.5px solid var(--c-line);}
+.btn-ghost:hover{border-color:var(--c-primary);transform:translateY(-2px);}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-hover);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.9rem;max-width:30rem;
+}
+.stat{background:#fff;border:1px solid var(--c-line);border-radius:14px;padding:.7rem .8rem;text-align:center;}
+.stat b{display:block;font-size:1.25rem;color:var(--c-primary-dark);}
+.stat span{font-size:.78rem;color:var(--c-ink-soft);}
+
+/* ---------- 通用区块 ---------- */
+.section{max-width:1180px;margin:0 auto;padding:3.4rem 1.2rem;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.14em;
+  color:var(--c-accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:.5rem;}
+.section-head p{color:var(--c-ink-soft);margin:0;}
+
+/* ---------- 角色图鉴卡片 ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:700;
+  background:#fff;border:1.5px solid var(--c-line);color:var(--c-ink-soft);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+.chip.active{background:var(--c-primary);border-color:var(--c-primary);color:#fff;box-shadow:0 8px 18px rgba(106,76,255,.28);}
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.3rem;
+}
+.card{
+  background:var(--c-card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--c-line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.card-img{position:relative;overflow:hidden;background:#efeaff;}
+.card-img img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(255,255,255,.92);color:var(--c-primary-dark);
+  font-size:.74rem;font-weight:800;padding:.22rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;margin-bottom:.35rem;}
+.card-body p{font-size:.88rem;color:var(--c-ink-soft);margin:0 0 .8rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--c-ink-soft);}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  padding:.28rem .68rem;border-radius:999px;font-size:.8rem;font-weight:700;
+  background:#f3f0ff;color:var(--c-primary-dark);
+  transition:background .2s,transform .15s;
+}
+.like-btn:hover{background:var(--c-accent-soft);}
+.like-btn.liked{background:var(--c-accent);color:#fff;}
+.like-btn.liked .heart{transform:scale(1.15);}
+.heart{display:inline-block;transition:transform .2s;}
+
+/* ---------- 风格流派 ---------- */
+.style-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.style-item{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;position:relative;overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.style-item::before{
+  content:"";position:absolute;inset:0 auto 0 0;width:5px;
+  background:linear-gradient(180deg,var(--c-primary),var(--c-accent));
+  transform:scaleY(0);transform-origin:top;transition:transform .3s;
+}
+.style-item:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:transparent;}
+.style-item:hover::before{transform:scaleY(1);}
+.style-item h3{font-size:1.08rem;margin-bottom:.55rem;}
+.style-item p{font-size:.9rem;color:var(--c-ink-soft);margin:0;}
+.style-num{
+  font-size:2.2rem;font-weight:900;line-height:1;
+  color:#efeaff;position:absolute;right:1rem;bottom:.8rem;letter-spacing:-.03em;
+}
+
+/* ---------- 时间线 ---------- */
+.timeline{position:relative;padding-left:1.6rem;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--c-primary),var(--c-accent));
+  opacity:.4;
+}
+.timeline-item{position:relative;padding-bottom:1.6rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:#fff;border:3px solid var(--c-primary);
+}
+.timeline-item time{
+  display:inline-block;font-size:.78rem;font-weight:800;color:var(--c-accent);
+  letter-spacing:.06em;margin-bottom:.25rem;
+}
+.timeline-item h3{font-size:1.02rem;margin-bottom:.3rem;}
+.timeline-item p{font-size:.9rem;color:var(--c-ink-soft);margin:0;}
+
+/* ---------- 赏析/评论 ---------- */
+.review-layout{display:grid;grid-template-columns:1.4fr 1fr;gap:1.4rem;}
+.review-main,.review-side{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.review-main img{border-radius:14px;margin-bottom:1rem;aspect-ratio:16/9;object-fit:cover;width:100%;}
+.review-main h3{font-size:1.15rem;margin-bottom:.6rem;}
+.review-main p{font-size:.93rem;color:var(--c-ink-soft);}
+.quote{
+  border-left:4px solid var(--c-accent);padding:.7rem 1rem;margin:1rem 0;
+  background:#fff5f9;border-radius:0 12px 12px 0;
+  font-size:.92rem;color:var(--c-ink);
+}
+.review-side h3{font-size:1.02rem;margin-bottom:.8rem;}
+.review-side li{
+  font-size:.88rem;color:var(--c-ink-soft);padding:.55rem 0;
+  border-bottom:1px dashed var(--c-line);display:flex;gap:.6rem;
+}
+.review-side li:last-child{border-bottom:none;}
+.review-side li b{color:var(--c-primary-dark);flex:0 0 5.5rem;}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--c-line);border-radius:14px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;font-weight:700;font-size:.96rem;
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#faf9ff;}
+.faq-q .icon{color:var(--c-primary);transition:transform .3s;flex:0 0 auto;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.1rem;font-size:.9rem;color:var(--c-ink-soft);
+}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1rem;}
+
+/* ---------- 数据/号召 ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#4b32c9,#6a4cff 46%,#ff6fa5 130%);
+  color:#fff;border-radius:26px;padding:2.6rem 1.8rem;text-align:center;
+  box-shadow:0 20px 46px rgba(75,50,201,.32);
+}
+.cta-band h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-bottom:.7rem;}
+.cta-band p{max-width:38rem;margin:0 auto 1.5rem;color:rgba(255,255,255,.9);}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--c-primary-dark);border-color:#fff;}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#1d1b2e;color:#c9c5e6;margin-top:1rem;padding:2.6rem 1.2rem 1.6rem;}
+.footer-inner{max-width:1180px;margin:0 auto;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+.footer-grid h4{font-size:.95rem;color:#fff;margin-bottom:.8rem;}
+.footer-grid p,.footer-grid li{font-size:.85rem;line-height:1.9;}
+.footer-grid a:hover{color:#fff;}
+.footer-brand{font-weight:900;font-size:1.15rem;color:#fff;margin-bottom:.6rem;display:block;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8e89ad;
+}
+
+/* ---------- 浮动按钮 ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:3rem;height:3rem;border-radius:50%;
+  background:var(--c-primary);color:#fff;font-size:1.1rem;z-index:70;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 26px rgba(106,76,255,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .3s,transform .3s,background .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.to-top:hover{background:var(--c-primary-dark);}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1d1b2e;color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;z-index:100;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 1.2rem 2.6rem;}
+  .review-layout{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .search-wrap input{width:7rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;align-items:center;justify-content:center;}
+  .header-inner{flex-wrap:wrap;}
+  .main-nav{
+    order:3;width:100%;display:none;border-top:1px solid var(--c-line);padding-top:.6rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.1rem;}
+  .main-nav a{padding:.7rem .8rem;}
+  .search-wrap input{width:6rem;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .section{padding:2.6rem 1.1rem;}
+  .cta-band{padding:2rem 1.2rem;border-radius:20px;}
+}
+@media (max-width:480px){
+  .header-inner{padding:.6rem .9rem;}
+  .search-wrap{display:none;}
+  .hero-actions .btn{width:100%;}
+  .card-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="二次元美少女 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      二次元美少女
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery">角色图鉴</a></li>
+        <li><a href="#styles">风格流派</a></li>
+        <li><a href="#news">动态时间线</a></li>
+        <li><a href="#review">优秀赏析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="search-wrap">
+      <input type="search" id="searchInput" placeholder="搜索角色或标签" aria-label="搜索二次元美少女角色或标签">
+      <button class="search-btn" id="searchBtn" aria-label="执行搜索">⌕</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-badge">二次元美少女 · 角色美学资料站</span>
+        <h1 id="heroTitle">读懂<span>二次元美少女</span>：<br>从角色设定到视觉风格的全景视角</h1>
+        <p class="hero-lead">
+          二次元美少女不只是课本里的一张立绘，它由发型、瞳色、服装剪裁、光影语气与性格张力共同构造。
+          我们以角色图鉴、风格流派、创作时间线与赏析评论四条线索，梳理动漫少女角色的形象逻辑，
+          帮助你理解日系插画与动画角色设计背后的审美秩序。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">进入角色图鉴</a>
+          <a class="btn btn-ghost" href="#styles">查看风格流派</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>120+</b><span>角色资料条目</span></div>
+          <div class="stat"><b>18</b><span>风格流派档案</span></div>
+          <div class="stat"><b>6</b><span>年度栏目专题</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1560972550-aba3456b5564?auto=format&fit=crop&w=1200&q=80"
+             alt="二次元美少女风格的紫发少女插画，站在柔和光影中" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 角色图鉴 -->
+  <section class="section" id="gallery" aria-labelledby="galleryTitle">
+    <div class="section-head">
+      <span class="eyebrow">Character Archive</span>
+      <h2 id="galleryTitle">角色图鉴：代表性二次元美少女形象</h2>
+      <p>下列条目按气质与设定维度归档，涵盖校园系、幻想系、日常治愈系与舞台系四类常见方向。点击标签可快速筛选，点赞数据会即时更新。</p>
+    </div>
+
+    <div class="filters" role="tablist" aria-label="角色类别筛选">
+      <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+      <button class="chip" data-filter="campus" role="tab" aria-selected="false">校园系</button>
+      <button class="chip" data-filter="fantasy" role="tab" aria-selected="false">幻想系</button>
+      <button class="chip" data-filter="heal" role="tab" aria-selected="false">日常治愈系</button>
+      <button class="chip" data-filter="stage" role="tab" aria-selected="false">舞台系</button>
+    </div>
+
+    <div class="card-grid" id="cardGrid">
+      <!-- JS 渲染 -->
+    </div>
+    <p id="emptyTip" style="display:none;color:var(--c-ink-soft);margin-top:1.2rem;">没有找到匹配的角色，换个关键词试试。</p>
+  </section>
+
+  <!-- 风格流派 -->
+  <section class="section" id="styles" aria-labelledby="stylesTitle">
+    <div class="section-head">
+      <span class="eyebrow">Style &amp; Aesthetics</span>
+      <h2 id="stylesTitle">风格流派：二次元美少女的视觉语法</h2>
+      <p>同样的少女形象，换一套光影和线条就会呈现完全不同的气质。以下四个方向是当下二次元美少女插画中最为常见的视觉语法。</p>
+    </div>
+    <div class="style-grid">
+      <article class="style-item">
+        <h3>赛璐璐平涂</h3>
+        <p>以清晰的色块分区与硬边阴影为主，强调轮廓线的干净利落。这类二次元美少女常见于动画原画与角色设定稿，色彩明度高，便于在动态画面中保持辨识度。</p>
+        <span class="style-num">01</span>
+      </article>
+      <article class="style-item">
+        <h3>厚涂质感</h3>
+        <p>弱化线稿，靠笔触与明暗过渡塑造体积。二次元美少女在厚涂语境中会获得更接近写实的皮肤质感与布料垂坠感，适合封面级插画与大型宣传视觉。</p>
+        <span class="style-num">02</span>
+      </article>
+      <article class="style-item">
+        <h3>水彩淡彩</h3>
+        <p>边缘渗色、纸纹明显、饱和度克制。水彩路线下的二次元美少女多用于日常系作品与手游卡面，擅长营造空气感和季节氛围。</p>
+        <span class="style-num">03</span>
+      </article>
+      <article class="style-item">
+        <h3>高对比舞台光</h3>
+        <p>用强逆光、彩色氛围灯和大量高光点亮主体，常见于偶像舞台与科幻设定。二次元美少女在这种光线下轮廓锐利、情绪饱满，极具视觉冲击力。</p>
+        <span class="style-num">04</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- 动态时间线 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="section-head">
+      <span class="eyebrow">Timeline</span>
+      <h2 id="newsTitle">动态时间线：二次元美少女形象演变记录</h2>
+      <p>从手绘动画时代到数字插画时代，二次元美少女的审美标准经历了几轮明显迭代。以下按年份记录关键节点。</p>
+    </div>
+    <div class="timeline">
+      <article class="timeline-item">
+        <time datetime="2026-11-18">2026 / 11</time>
+        <h3>年度插画展「少女光谱」开展</h3>
+        <p>展览以二次元美少女的身体比例、发型结构与服装剪裁为核心议题，集中呈现近五年间的日系插画流向，并设置角色设定手稿专区。</p>
+      </article>
+      <article class="timeline-item">
+        <time datetime="2026-08-02">2026 / 08</time>
+        <h3>夏季同人志绘画启事发布</h3>
+        <p>面向插画作者的征集围绕「少女的日常感」展开，强调生活化场景与自然光影。投稿方向包括校园、便利店铺面、雨季自拍与屋顶天台。</p>
+      </article>
+      <article class="timeline-item">
+        <time datetime="2026-04-27">2026 / 04</time>
+        <h3>角色设计公开课上线</h3>
+        <p>课程拆解二次元美少女的五官排布比例、瞳色层次与发束分组方法，并演示如何通过服装纹样暗示角色身份与所属世界观。</p>
+      </article>
+      <article class="timeline-item">
+        <time datetime="2025-12-10">2025 / 12</time>
+        <h3>冬季主题薄本发布</h3>
+        <p>收录十二位原创二次元美少女角色的冬季限定设定，重点讨论围巾、大衣与厚袜子在造型中的比例调节作用，以及雪景反光的处理方式。</p>
+      </article>
+      <article class="timeline-item">
+        <time datetime="2025-06-15">2025 / 06</time>
+        <h3>ACG 角色设定研讨记录</h3>
+        <p>参与讨论者围绕「记忆点设计」展开交流：如何在有限篇幅内让二次元美少女的形象被一眼记住，色彩占比与饰品位置是高频答案。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 赏析 -->
+  <section class="section" id="review" aria-labelledby="reviewTitle">
+    <div class="section-head">
+      <span class="eyebrow">Review</span>
+      <h2 id="reviewTitle">优秀赏析：一张二次元美少女立绘的阅读顺序</h2>
+      <p>观看一张二次元美少女插画时，视线通常有固定路径。理解这个路径，比单纯的赞美更有价值。</p>
+    </div>
+    <div class="review-layout">
+      <article class="review-main">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1200&q=80"
+             alt="日系插画风格的二次元美少女立绘，构图强调眼神与发丝飘动" loading="lazy" width="1200" height="675">
+        <h3>从眼神开始：构图重心的三种落点</h3>
+        <p>
+          人的视线进入一张二次元美少女插画时，最先被捕获的往往是眼部高光的位置。高光偏向画面内侧，角色会显得专注；偏向下方，则多了一层情绪化的柔意。
+          在这一基础上，发丝的走向会引导视线向下，进而落到肩线与服装领口。
+        </p>
+        <div class="quote">
+          「好的二次元美少女立绘并不依赖复杂的背景，它靠一张清晰的脸和一个明确的动作意图完成交流。」
+        </div>
+        <p>
+          第二个阅读落点是手部。手的位置决定了画面的重心高低，也决定了角色是在「观察」「递出」还是「自我整理」。
+          当手部与面部构成一条斜线时，画面的流动感最强，这也是许多日系插画偏爱微微侧身的姿态的原因。
+        </p>
+        <p>
+          第三个落点是色彩占比。二次元美少女的配色通常会锁定一主一辅一强调的三角关系：发色承担主体的色相，服装承担辅色的大面积平铺，
+          而饰品、蝴蝶结或手中物件则以高饱和的强调色完成收束。理解了这层关系，再去看任何一张角色立绘，都能迅速判断其设计意图。
+        </p>
+        <div class="card-meta" style="margin-top:1.2rem;">
+          <span>文 / 角色美学栏目</span>
+          <span style="display:flex;gap:.5rem;">
+            <button class="like-btn" data-like="review"><span class="heart">♥</span> 欣赏 <span class="count">86</span></button>
+            <button class="like-btn" id="copyLink"><span>⧉</span> 复制链接</button>
+          </span>
+        </div>
+      </article>
+      <aside class="review-side">
+        <h3>本页快速要点</h3>
+        <ul>
+          <li><b>构图重心</b><span>眼神、手部与服饰领口构成三点式阅读路径。</span></li>
+          <li><b>色彩三角</b><span>主发色、辅服装色、强调饰品色保持明确层级。</span></li>
+          <li><b>发束分组</b><span>大束定走向，小束补细节，避免线条平均用力。</span></li>
+          <li><b>光照语气</b><span>硬光表现朝气，柔光表现亲切，逆光表现距离感。</span></li>
+          <li><b>身份暗示</b><span>纹样、配件与配色共同支撑二次元美少女的角色设定。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">常见问答：关于二次元美少女的六个基础问题</h2>
+      <p>以下问题来自同人创作咨询与读者留言，覆盖角色设计、风格选择与配色思路。</p>
+    </div>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">二次元美少女的五官比例有什么规律？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>常见的二次元美少女设定会把眼睛放得更大、更靠下，下颌线条更短更圆，以强调幼态与情绪浓度。鼻梁通常简化为一个高光点，嘴部则以小体量配合表情变化。整体比例更接近 1:5.5 至 1:6 的头身比，而不是写实性的 1:7.5。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新手画二次元美少女，应该先练什么？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>建议先用单一颜色循环临摹三视图，把头部球体、颈部和肩线的关系固定下来。之后练习发束分组：先把头发拆成三到四块大体积，再补细节。最后再投入服装与配饰的练习，因为衣服的结构理解依赖正确的人体动态。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">怎样让二次元美少女的角色更有辨识度？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>识别度来自一个明确的视觉记忆点：独特的发型剪影、标志性饰品、反常的瞳色或高频出现的道具。建议在草稿阶段只保留一个最强特征，其余部分做减法，避免视觉元素互相争抢注意力。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">日系插画和厚涂风格能结合吗？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>完全可以。做法是保留日系插画的五官比例与发束结构，同时用厚涂的明暗过渡塑造体积。关键在于线稿的取舍：可以只在暗部保留线条，亮部用色块边缘代替，这样既保留二次元美少女的清爽感，又具有厚度。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">同人创作中需要注意哪些规范？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>首先尊重原作的角色设定与公开的创作指引；其次避免将二次元美少女形象用于可能引发误解的商业语境；最后在作品中标注原创或同人属性，便于读者区分。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一套配色方案大概需要准备几种颜色？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>推荐控制在五到七色：主色、辅色、强调色各一到两种，再加一个深值的固有色与一个高光色。二次元美少女的配色一旦超过这个范围，画面就容易失去层次，反而显得杂乱。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="cta-band">
+      <h2 id="ctaTitle">持续关注二次元美少女的创作现场</h2>
+      <p>我们每月整理角色设定手稿、色彩研究笔记与同人创作指南，全部围绕二次元美少女的形象表达展开，欢迎收藏本页并随时回来查阅。</p>
+      <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;">
+        <a class="btn btn-primary" href="#gallery" style="background:#fff;color:var(--c-primary-dark);box-shadow:none;">回到角色图鉴</a>
+        <button class="btn btn-ghost" id="favBtn">☆ 收藏本期专题</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">二次元美少女</span>
+        <p>专注二次元美少女角色研究与日系插画风格整理的内容站点。所有条目为资料性描述，用于帮助读者理解动漫少女角色的设计逻辑与美学表达。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#gallery">角色图鉴</a></li>
+          <li><a href="#styles">风格流派</a></li>
+          <li><a href="#news">动态时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#review">立绘赏析</a></li>
+          <li><a href="#faq">创作问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <p>二次元美少女 · 动漫少女角色 · 日系插画 · 角色图鉴 · 少女配色</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 二次元美少女资料站 · 内容仅作美学交流</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ---------- 数据 ---------- */
+  var characters = [
+    {name:"星野遥", cat:"campus", tags:["校园系","短发","学生会"],
+     desc:"浅蓝短发搭配深色水手服，气质克制，眉眼间保留了校园系二次元美少女的清澈感。",
+     img:"https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=800&q=80",
+     alt:"校园系二次元美少女星野遥的短发立绘", likes:128},
+    {name:"白鸟凛", cat:"fantasy", tags:["幻想系","银发","法师"],
+     desc:"银白长发与发光瞳色构成幻想系二次元美少女的典型记忆点，服饰以金属纹样强化身份感。",
+     img:"https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80",
+     alt:"幻想系二次元美少女白鸟凛的银发造型", likes:214},
+    {name:"小满", cat:"heal", tags:["日常治愈系","双马尾","便利店"],
+     desc:"柔和暖色调、松垮针织外套与双马尾，呈现日常治愈系二次元美少女的松弛氛围。",
+     img:"https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80",
+     alt:"日常治愈系二次元美少女小满的暖色系头像", likes:163},
+    {name:"绫音", cat:"stage", tags:["舞台系","高马尾","偶像"],
+     desc:"高饱和舞台光与高马尾形成强烈剪影，是舞台系二次元美少女最具冲击力的表现方式。",
+     img:"https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80",
+     alt:"舞台系二次元美少女绫音在强光下的造型", likes:272},
+    {name:"雪村葵", cat:"campus", tags:["校园系","长发","文学部"],
+     desc:"深色长发与安静的眼神，配合白衬衫领口，塑造出校园系二次元美少女的书卷气质。",
+     img:"https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80",
+     alt:"校园系二次元美少女雪村葵的长发立绘", likes:97},
+    {name:"绯月", cat:"fantasy", tags:["幻想系","红发","剑士"],
+     desc:"绯红短发与轻甲结构，强调幻想系二次元美少女的动势与战斗准备状态。",
+     img:"https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80",
+     alt:"幻想系二次元美少女绯月的红发剑士形象", likes:188},
+    {name:"南柚", cat:"heal", tags:["日常治愈系","短发","天台"],
+     desc:"自然侧光与轻微逆风，把日常治愈系二次元美少女的松弛质感表现得恰到好处。",
+     img:"https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80",
+     alt:"日常治愈系二次元美少女南柚的天台侧光造型", likes:141},
+    {name:"天城织", cat:"stage", tags:["舞台系","短发","制作人"],
+     desc:"干净利落的短发与舞台服装的对称剪裁，形成舞台系二次元美少女的干练气质。",
+     img:"https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=80",
+     alt:"舞台系二次元美少女天城织的短发造型", likes:205}
+  ];
+
+  var grid = document.getElementById("cardGrid");
+  var emptyTip = document.getElementById("emptyTip");
+  var currentFilter = "all";
+
+  function render(list){
+    grid.innerHTML = "";
+    emptyTip.style.display = list.length ? "none" : "block";
+    list.forEach(function(c){
+      var card = document.createElement("article");
+      card.className = "card";
+      card.innerHTML =
+        '<div class="card-img">' +
+          '<img src="' + c.img + '" alt="' + c.alt + '" loading="lazy" width="800" height="533">' +
+          '<span class="tag">' + c.tags[0] + '</span>' +
+        '</div>' +
+        '<div class="card-body">' +
+          '<h3>' + c.name + '</h3>' +
+          '<p>' + c.desc + '</p>' +
+          '<div class="card-meta">' +
+            '<span>' + c.tags.slice(1).join(" · ") + '</span>' +
+            '<button class="like-btn" data-like="' + c.name + '" aria-label="为' + c.name + '点赞">' +
+              '<span class="heart">♥</span> <span class="count">' + c.likes + '</span>' +
+            '</button>' +
+          '</div>' +
+        '</div>';
+      grid.appendChild(card);
+    });
+  }
+
+  render(characters);
+
+  /* ---------- 标签筛选 ---------- */
+  var chips = document.querySelectorAll(".chip");
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("active"); c.setAttribute("aria-selected","false"); });
+      chip.classList.add("active");
+      chip.setAttribute("aria-selected","true");
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  function applyFilter(){
+    var kw = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+    var list = characters.filter(function(c){
+      var matchCat = currentFilter === "all" || c.cat === currentFilter;
+      var matchKw = !kw || c.name.toLowerCase().indexOf(kw) > -1 ||
+                    c.desc.toLowerCase().indexOf(kw) > -1 ||
+                    c.tags.join(" ").toLowerCase().indexOf(kw) > -1;
+      return matchCat && matchKw;
+    });
+    render(list);
+  }
+
+  /* ---------- 搜索 ---------- */
+  var searchInput = document.getElementById("searchInput");
+  var searchBtn = document.getElementById("searchBtn");
+  searchBtn.addEventListener("click", function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? "已按关键词筛选角色" : "已显示全部角色");
+  });
+  searchInput.addEventListener("input", applyFilter);
+  searchInput.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* ---------- 点赞 ---------- */
+  grid.addEventListener("click", function(e){
+    var btn = e.target.closest(".like-btn");
+    if(!btn) return;
+    var countEl = btn.querySelector(".count");
+    var n = parseInt(countEl.textContent, 10);
+    if(btn.classList.contains("liked")){
+      btn.classList.remove("liked");
+      countEl.textContent = n - 1;
+    }else{
+      btn.classList.add("liked");
+      countEl.textContent = n + 1;
+      showToast("已为「" + btn.dataset.like + "」点赞");
+    }
+  });
+
+  /* ---------- 赏析区点赞 ---------- */
+  var reviewLike = document.querySelector('[data-like="review"]');
+  if(reviewLike){
+    reviewLike.addEventListener("click", function(){
+      var countEl = reviewLike.querySelector(".count");
+      var n = parseInt(countEl.textContent, 10);
+      if(reviewLike.classList.contains("liked")){
+        reviewLike.classList.remove("liked");
+        countEl.textContent = n - 1;
+      }else{
+        reviewLike.classList.add("liked");
+        countEl.textContent = n + 1;
+        showToast("感谢你的欣赏");
+      }
+    });
+  }
+
+  /* ---------- 收藏 ---------- */
+  var favBtn = document.getElementById("favBtn");
+  var faved = false;
+  favBtn.addEventListener("click", function(){
+    faved = !faved;
+    favBtn.textContent = faved ? "★ 已收藏本期专题" : "☆ 收藏本期专题";
+    showToast(faved ? "已加入收藏列表" : "已取消收藏");
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById("copyLink");
+  if(copyBtn){
+    copyBtn.addEventListener("click", function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast("链接已复制到剪贴板"); })
+        .catch(function(){ showToast("复制失败，请手动复制地址栏链接"); });
+      }else{
+        var tmp = document.createElement("input");
+        tmp.value = url;
+        document.body.appendChild(tmp);
+        tmp.select();
+        try{ document.execCommand("copy"); showToast("链接已复制到剪贴板"); }
+        catch(err){ showToast("复制失败，请手动复制地址栏链接"); }
+        document.body.removeChild(tmp);
+      }
+    });
+  }
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click", function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains("open");
+      item.classList.toggle("open");
+      q.setAttribute("aria-expanded", String(!isOpen));
+    });
+  });
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", String(open));
+  });
+  mainNav.querySelectorAll("a").forEach(function(a){
+    a.addEventListener("click", function(){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 420);
+  });
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2000);
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "二次元美少女",
+  "url": "https://example.com/",
+  "description": "二次元美少女角色图鉴与日系插画风格赏析资料站，覆盖动漫少女角色设定、色彩与构图方法。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "二次元美少女资料站"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "二次元美少女"
+  },
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
